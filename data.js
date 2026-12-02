@@ -1562,6 +1562,7 @@ const QUESTIONS = [
     e: "The Note on page 288 states: 'Foreign Exchange Risk (including gold) - All assets and liabilities of the bank (on and off balance sheet) that are denominated in currencies other than reporting currency are exposed to foreign exchange risk in addition to the risks identified above.'"
   },
   {
+    {
     id: "s11-q10",
     section: 11,
     diff: "HARD",
@@ -1570,4 +1571,151 @@ const QUESTIONS = [
       "Credit Risk, Market Risk, and IRRBB",
       "Credit Risk and IRRBB only (Settlement, Pre-Settlement, and Market Risk are No)",
       "Credit Risk and Settlement Risk only",
-      "Credit Risk, Pre-Settlement Risk, and Market
+      "Credit Risk, Pre-Settlement Risk, and Market Risk"
+    ],
+    a: 1,
+    e: "Items 11 and 12 on page 285 show that Leveraged Finance and Syndicated Lending carry Credit Risk/Counterparty = Yes and Interest Rate Risk in the Banking Book (IRRBB) = Yes, while Settlement Risk, Pre-Settlement Risk, and Market Risk are all marked No."
+  },
+
+  // ==================== SECTION 12 ====================
+  {
+    id: "s12-q1",
+    section: 12,
+    diff: "HARD",
+    q: "Under Section 12.1 (Digital Lending, p. 279), which six central objectives define Access Bank's digital lending process, and which two companion frameworks govern it?",
+    o: [
+      "Zero collateral, instant write-off, automated FX, agency fees, staff loans, and SME scaling; governed by CBN Microfinance Policy",
+      "Increased operational efficiency, driving scale with existing customers, reaching new customers, improving customer experience, addressing operational risk issues, and ensuring cyber security/safety; governed with the Digital Lending Framework and Digital Risk Management Framework",
+      "Eliminating credit bureaus, bypassing KYC, lowering CAR, increasing TODs, automating restructuring, and hedging oil prices; governed by Market Risk Policy",
+      "Paperless offer letters, open-ended guarantees, and automated GSI waivers; governed by Basel II Pillar 3"
+    ],
+    a: 1,
+    e: "Section 12.1 (p. 279) lists those exact six central objectives for loans applied for, disbursed, and managed through digital channels, and directs staff to the Digital Lending Framework and Digital Risk Management Framework."
+  },
+  {
+    id: "s12-q2",
+    section: 12,
+    diff: "EXPERT",
+    q: "In the Setting of Exposure and Risk Limits note (p. 290), what fundamental distinction separates an Exposure Limit (EL) from a Risk Limit (RL), and what is their typical review horizon?",
+    o: [
+      "EL applies only to Trading Book; RL applies only to Banking Book; both set for 5 years",
+      "EL sets a ceiling across books/dimensions to avoid concentration risk, whereas RL considers sensitivity and volatility of risk factors (potential losses); both are typically set for one year",
+      "EL measures expected loss; RL measures unexpected loss; both set quarterly",
+      "EL applies to retail loans; RL applies to corporate loans; both set monthly"
+    ],
+    a: 1,
+    e: "Page 290 explains that Exposure Limits (EL) cap concentration across dimensions (industry, geography, sector, counterparty), whereas Risk Limits (RL) capture sensitivity and volatility of risk factors because two equal-sized exposures can carry totally different potential losses. Both are typically set for one year."
+  },
+  {
+    id: "s12-q3",
+    section: 12,
+    diff: "EXPERT",
+    q: "Under 'Defining Risk Appetite' (Section 5.2.20, p. 292), which quantitative examples illustrate Access Bank's solvency-based and rating-based risk tolerance themes?",
+    o: [
+      "Not risking more than 10% of regulatory capital; not allowing external rating to fall by more than 1 notch",
+      "Not risking more than 25% of regulatory capital; not allowing external rating to fall by more than 2 notches",
+      "Not risking more than 40% of regulatory capital; not allowing external rating to fall by more than 3 notches",
+      "Not risking more than 15% of total assets; maintaining an internal rating of 1 only"
+    ],
+    a: 1,
+    e: "Section 5.2.20 (p. 292) gives the exact illustrative tolerance examples: a solvency-based theme of not risking more than 25% of regulatory capital, and a rating-based theme of not allowing external rating to fall by more than 2 notches."
+  },
+  {
+    id: "s12-q4",
+    section: 12,
+    diff: "EXPERT",
+    q: "According to Sections 5.2.23–5.2.24 (p. 293), how do (a) product complexity and (b) liquidity/tradability of risk-transfer instruments affect the Bank's Risk Appetite?",
+    o: [
+      "Higher product complexity increases risk appetite; higher liquidity lowers risk tolerance",
+      "Higher product complexity lowers the ability to measure risks due to model risks (limiting risk tolerance); higher liquidity/tradability of risk-transfer instruments increases the ability to tolerate risks",
+      "Both higher product complexity and higher liquidity reduce risk appetite equally",
+      "Neither product complexity nor market liquidity affects risk tolerance once BOD sets limits"
+    ],
+    a: 1,
+    e: "Sections 5.2.23–5.2.24 (p. 293) state that higher product complexity reduces risk measurability due to model risks (limiting risk tolerance), while higher liquidity of risk-transfer instruments improves the bank's ability to tolerate more risks."
+  },
+  {
+    id: "s12-q5",
+    section: 12,
+    diff: "EXPERT",
+    q: "How does correlation among risks influence Risk Appetite under Section 5.2.25 (p. 293)?",
+    o: [
+      "Higher possibility of concurrent losses across credit, market, and operational risks increases risk tolerance",
+      "Lower correlation between corporate and retail credit risks leads to a higher risk appetite for credit risk, whereas higher possibility of concurrent losses across risk types lowers risk tolerance",
+      "Intra-risk correlation has no impact on risk appetite, only cross-border correlation matters",
+      "Lower correlation between corporate and retail credit risks reduces risk appetite for credit risk"
+    ],
+    a: 1,
+    e: "Section 5.2.25 (p. 293) explains that higher possibility of concurrent losses across credit, market, and operational risks lowers risk tolerance, while lower intra-risk correlation (e.g., between corporate and retail credit risks) supports a higher risk appetite for credit risk."
+  },
+  {
+    id: "s12-q6",
+    section: 12,
+    diff: "HARD",
+    q: "Under Acceptable Standards in Setting Risk Appetite (Section 5.2.26, p. 293), why must Risk Appetite NOT be set unilaterally by either business or risk functions?",
+    o: [
+      "Because CBN requires external auditors to draft the Risk Appetite statement",
+      "Because unilaterally set risk appetite will be biased either toward business (more risk taking) or risk (less risk taking), instead of balancing risk-return trade-offs through dialogue",
+      "Because only the Subsidiary MDs are authorized to determine Risk Appetite",
+      "Because Risk Appetite must be set solely by the Funds Transfer Pricing engine"
+    ],
+    a: 1,
+    e: "Section 5.2.26 (p. 293) mandates setting Risk Appetite through a dialogue between risk-taking and business functions after carefully considering the risk-return trade-off, warning that unilateral setting introduces bias."
+  },
+  {
+    id: "s12-q7",
+    section: 12,
+    diff: "EXPERT",
+    q: "In the List of Abbreviations (pp. 294–295), what do DAUD, DAUE, and DPG stand for respectively?",
+    o: [
+      "Direct Advance Under Default, Direct Asset Under Escrow, Deferred Principal Guarantee",
+      "Drawings Against Uncleared Drafts, Drawings Against Uncleared Effects, Deferred Payment Guarantee",
+      "Daily Audit Underwriting Data, Default Asset Unsecured Exposure, Direct Performance Guarantee",
+      "Debt Amortization Under Distress, Deferred Asset Utilization Entry, Domestic Payment Guarantee"
+    ],
+    a: 1,
+    e: "Pages 294–295 expand: DAUD = Drawings Against Uncleared Drafts; DAUE = Drawings Against Uncleared Effects; and DPG = Deferred Payment Guarantee."
+  },
+  {
+    id: "s12-q8",
+    section: 12,
+    diff: "HARD",
+    q: "According to pages 295–296, which set of expansions for EFSV, OSUC, RDS, and SEDOL is completely accurate?",
+    o: [
+      "Effective Fair Sale Value; Outstanding Secured Unpaid Credits; Risk Data System; Securities Exchange Daily Official List",
+      "Expected Forced Sale Value; Outstanding and Unused Commitments; Reference Data Set; Stock Exchange Daily Official List",
+      "Estimated Financial Salvage Value; Overdue Short-term Unsecured Credit; Regulatory Default Standard; Sovereign Equity Daily Official List",
+      "Expected Future Sale Value; Obligor Single Unimpaired Ceiling; Risk Rating Data Source; Secondary Exchange Daily Official List"
+    ],
+    a: 1,
+    e: "Pages 295–296 define: EFSV = Expected Forced Sale Value, OSUC = Outstanding and Unused Commitments, RDS = Reference Data Set, and SEDOL = Stock Exchange Daily Official List."
+  },
+  {
+    id: "s12-q9",
+    section: 12,
+    diff: "HARD",
+    q: "In the List of Abbreviations and Acronyms (pp. 294–298), what do AIRB, FIRB, RRLE, and RRS stand for?",
+    o: [
+      "Automated Internal Risk Benchmark, Fixed Internal Risk Base, Risk Review Limit Exception, Rapid Risk System",
+      "Advanced Internal Rating Based, Foundation Internal Rating Based, Risk Rating Limit Exceptions, Rapid Risk Screen",
+      "Annual Internal Review Board, Federal Internal Risk Bureau, Regulatory Risk Limit Exposure, Risk Reporting Standard",
+      "Advanced Interest Rate Basis, Floating Interest Rate Benchmark, Residual Risk Loss Estimate, Retail Risk Scorecard"
+    ],
+    a: 1,
+    e: "Pages 294–296 expand: AIRB = Advanced Internal Rating Based; FIRB = Foundation Internal Rating Based; RRLE = Risk Rating Limit Exceptions; and RRS = Rapid Risk Screen."
+  },
+  {
+    id: "s12-q10",
+    section: 12,
+    diff: "HARD",
+    q: "In the List of Abbreviations (pp. 294–297), what do CIBD, CBD, PF, and TCC stand for?",
+    o: [
+      "Central Investment Banking Desk, Commercial Business Desk, Portfolio Fund, Total Credit Ceiling",
+      "Corporate and Investment Banking Division, Commercial Banking Division, Provident Fund, Tax Clearance Certificate",
+      "Credit Information Bureau Department, Central Bank Directive, Project Finance, Total Collateral Coverage",
+      "Corporate Institutional Banking Division, Consumer Banking Division, Pension Fund, Trade Credit Certificate"
+    ],
+    a: 1,
+    e: "Pages 294, 296, and 297 expand: CIBD = Corporate and Investment Banking Division; CBD = Commercial Banking Division; PF = Provident Fund; and TCC = Tax Clearance Certificate."
+  }
+];
