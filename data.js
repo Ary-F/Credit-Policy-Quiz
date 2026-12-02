@@ -1561,7 +1561,6 @@ const QUESTIONS = [
     a: 1,
     e: "The Note on page 288 states: 'Foreign Exchange Risk (including gold) - All assets and liabilities of the bank (on and off balance sheet) that are denominated in currencies other than reporting currency are exposed to foreign exchange risk in addition to the risks identified above.'"
   },
-  {
     {
     id: "s11-q10",
     section: 11,
