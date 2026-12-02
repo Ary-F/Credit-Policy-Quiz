@@ -581,7 +581,356 @@ const QUESTIONS = [
     a: 1,
     e: "Section 4.2.2.8 (p. 47) assigns portfolio surveillance, covenant monitoring, and regulatory reporting for on-lending schemes to the On-Lending Schemes Risk Management Unit."
   },
-
+{
+    id: "s4-q11",
+    section: 4,
+    diff: "HARD",
+    q: "In the Credit Risk Organization Structure diagram (Section 4.1, p. 36), which two entities sit directly under 'Credit Risk Monitoring and Control' and report upward to the Board Credit Committee / BOD?",
+    o: [
+      "Risk Quality Assurance and Internal Audit",
+      "Management Credit Committee and Criticized Assets Committee",
+      "Credit Portfolio Management and Remedial Assets Management Unit",
+      "Chief Risk Officer and Group Head, Corporate Counsel"
+    ],
+    a: 1,
+    e: "The organizational chart in Section 4.1 (p. 36) places the Management Credit Committee and Criticized Assets Committee side-by-side under 'Credit Risk Monitoring and Control', sitting above 'Credit Risk Implementation' (Chief Risk Officer and Credit Risk Management Groups) and below 'Credit Risk Policy and Strategy' (BOD and BCC)."
+  },
+  {
+    id: "s4-q12",
+    section: 4,
+    diff: "HARD",
+    q: "Under Section 4.2 (pp. 36–37), who oversees the implementation of credit risk policy guidelines across all credit risk-taking functions in the bank, and who handles the operational aspects of implementing them?",
+    o: [
+      "The Managing Director oversees implementation; SBU Executive Directors handle operational aspects",
+      "The Chief Risk Officer oversees implementation across all credit risk-taking functions; the Credit Risk Management department handles operational aspects",
+      "The Board Credit Committee oversees implementation; Credit Administration handles operational aspects",
+      "The Head of Internal Audit oversees implementation; Relationship Managers handle operational aspects"
+    ],
+    a: 1,
+    e: "Pages 36–37 state that the Credit Risk Management department is responsible for operational aspects of implementing credit risk policy guidelines, while the Chief Risk Officer (head of Credit Risk Management function) oversees implementation throughout all credit risk-taking functions in the bank."
+  },
+  {
+    id: "s4-q13",
+    section: 4,
+    diff: "EXPERT",
+    q: "Under Section 4.2.1.1, on whose recommendation does the Board of Directors approve the Bank's overall risk tolerance for credit risk, and how is ongoing compliance with CBN prudential limits and internal concentration policies verified?",
+    o: [
+      "On the recommendation of the BCC Chairman; verified via semi-annual management self-assessments",
+      "On the recommendation of the Chief Risk Officer; verified through regular independent reviews",
+      "On the recommendation of the Managing Director; verified solely through external statutory audits",
+      "On the recommendation of the Group Treasurer; verified via quarterly RM attestations"
+    ],
+    a: 1,
+    e: "Page 37 mandates that the Board approves the Bank's overall credit risk tolerance consistent with business strategy based on the recommendation of the Chief Risk Officer, and that independent reviews be conducted regularly to verify ongoing compliance with CBN prudential limits/standards and established internal policies."
+  },
+  {
+    id: "s4-q14",
+    section: 4,
+    diff: "EXPERT",
+    q: "How does Section 4.2.1 divide authority regarding Credit Approval Officers and the assignment of credit approval authority (pp. 38)?",
+    o: [
+      "The CRO appoints Credit Approval Officers unilaterally without Board or MCC involvement",
+      "The Board of Directors appoints Credit Approval Officers and delegates approval authorities; the Board Credit Committee approves the assignment of credit approval authority on the recommendation of the Management Credit Committee (MCC)",
+      "The Managing Director appoints Credit Approval Officers on the recommendation of Business Unit Group Heads",
+      "The MCC appoints Credit Approval Officers directly and reports them annually to Internal Audit"
+    ],
+    a: 1,
+    e: "Page 38 states under BOD responsibilities (4.2.1.1) that the Board appoints Credit Approval Officers and delegates approval authorities to individuals and committees, while under BCC responsibilities (4.2.1.2) the BCC approves assignment of credit approval authority on the recommendation of the MCC."
+  },
+  {
+    id: "s4-q15",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which two oversight functions are explicitly assigned to the Board Credit Committee (BCC) on page 39 regarding capital adequacy and Internal Audit?",
+    o: [
+      "Approving CBN capital-raising issuances and auditing branch security vaults annually",
+      "Regularly monitoring the adequacy of Credit Risk capital maintained by the Bank based on its capital policy, and reviewing Internal Audit issues impacting Credit Risk Management to make suitable recommendations to the BOD",
+      "Setting the Bank's overall Leverage Ratio target and appointing the Head of Group Internal Audit",
+      "Approving daily liquidity ratios and writing off audit-flagged loans without BOD involvement"
+    ],
+    a: 1,
+    e: "Page 39 explicitly tasks BCC with regularly monitoring the adequacy of Credit Risk capital maintained by the Bank based on the capital policy, and reviewing issues raised by Internal Audit that impact Credit Risk Management to make suitable recommendations to the BOD."
+  },
+  {
+    id: "s4-q16",
+    section: 4,
+    diff: "HARD",
+    q: "What document governs the composition and meeting frequency of the BCC, and who is empowered to convene a special BCC meeting (Section 4.2.1.2.1, p. 39)?",
+    o: [
+      "The Credit Policy Guide Appendix; convened by the Chief Risk Officer",
+      "The Charter for Board Credit Committee; special meetings may be convened at the instance of the Chairman of the Committee",
+      "BOFIA 2020 Section 19; convened at the instance of the Managing Director",
+      "The Enterprise Risk Management Framework; convened by the Company Secretary"
+    ],
+    a: 1,
+    e: "Section 4.2.1.2.1 (p. 39) states BCC composition and meeting frequency are governed by the Charter for Board Credit Committee, and that while BCC meets at least once quarterly, special meetings may be convened at the instance of the Chairman of the Committee."
+  },
+  {
+    id: "s4-q17",
+    section: 4,
+    diff: "HARD",
+    q: "How does Section 4.2.1.3 (p. 39) define the Management Credit Committee's (MCC) institutional status and dual role?",
+    o: [
+      "It is an advisory sub-committee of CAC performing audit review and loan recovery",
+      "It is the highest management approval body for credits in Access Bank and performs the dual role of credit policy articulation and credit approval",
+      "It is the highest Board committee performing capital allocation and regulatory reporting",
+      "It is an operational desk performing daily transaction monitoring and collateral valuation"
+    ],
+    a: 1,
+    e: "Section 4.2.1.3 (p. 39) defines MCC as the highest management approval body for credits in Access Bank, performing the dual role of credit policy articulation and credit approval."
+  },
+  {
+    id: "s4-q18",
+    section: 4,
+    diff: "EXPERT",
+    q: "Under Section 4.2.1.3 (p. 40), who provides the inputs upon which the MCC selects, evaluates, validates, and upgrades credit risk rating models?",
+    o: [
+      "External Rating Agencies (Agusto / Fitch / GCR)",
+      "Credit Risk Management Department",
+      "Group Internal Audit and Conduct & Compliance",
+      "Market-Facing Business Unit Group Heads"
+    ],
+    a: 1,
+    e: "Page 40 explicitly assigns MCC the function to 'Select, evaluate, validate and upgrade credit risk rating models based on the inputs given by Credit Risk Management Department.'"
+  },
+  {
+    id: "s4-q19",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which of the following is NOT listed among the nine areas for which MCC provides guidelines under Section 4.2.1.3 (p. 40)?",
+    o: [
+      "Formulation of Approval Matrix for credit approving powers and Prudential limits on large credit exposures",
+      "Standards for collateral, Credit review mechanism, and Risk concentrations",
+      "Pricing of facilities, Provisioning, and Portfolio management",
+      "Appointment of external statutory auditors and determination of staff bonus pools"
+    ],
+    a: 3,
+    e: "Page 40 lists exactly nine areas for MCC guidelines: Formulation of Approval Matrix, Prudential limits on large credit exposures, Standards for collateral, Credit review mechanism, Risk concentrations, Portfolio management, Risk monitoring and evaluation, Pricing of facilities, and Provisioning."
+  },
+  {
+    id: "s4-q20",
+    section: 4,
+    diff: "EXPERT",
+    q: "In the composition of the MCC (Section 4.2.1.4, p. 40), who serves as Chairman and Vice Chairman, and who must approve a nominee if the Head of Legal sits via a nominee?",
+    o: [
+      "Executive Director Risk Management is Chairman; CRO is Vice Chairman; Legal nominee approved by Company Secretary",
+      "Managing Director/CEO is Chairman; Deputy Managing Directors are Vice Chairman; Head of Legal's nominee must be approved by the MD/CEO",
+      "Board Credit Committee Chairman chairs MCC; MD/CEO is Vice Chairman; Legal nominee approved by General Counsel",
+      "SBU Executive Director is Chairman; Group Head CRM is Vice Chairman; Legal nominee approved by MCC Secretary"
+    ],
+    a: 1,
+    e: "Section 4.2.1.4 (p. 40) establishes MD/CEO as Chairman, Deputy Managing Directors as Vice Chairman, and specifies 'Head of Legal (or his/her nominee as approved by the MD/CEO)'."
+  },
+  {
+    id: "s4-q21",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which officers 'sit in attendance' at MCC meetings (distinct from core voting members), and which team acts as the MCC Secretariat (Section 4.2.1.4, pp. 40–41)?",
+    o: [
+      "Only External Auditors sit in attendance; Legal Department acts as Secretariat",
+      "Head Group Conduct & Compliance, Group Head Internal Audit, CRM Team Leads/Unit Heads, one Legal Dept officer, Other Group/Zonal/Sector Heads, All other Lending Officers, and the Credit Governance Team (which acts as Secretariat)",
+      "Only SBU Executive Directors sit in attendance; Portfolio Management acts as Secretariat",
+      "CBN examiners and Subsidiary MDs sit in attendance; Risk Quality Assurance acts as Secretariat"
+    ],
+    a: 1,
+    e: "Pages 40–41 list all officers sitting in attendance at MCC meetings—Head Group Conduct & Compliance, Group Head Internal Audit, CRM Team leads/Unit Heads, one Legal officer nominated by Group Head, the Credit Governance Team (Secretariat), other Group/Zonal/Sector Heads, and all other Lending Officers."
+  },
+  {
+    id: "s4-q22",
+    section: 4,
+    diff: "EXPERT",
+    q: "If both the MCC Chairman and Vice Chairman are absent, how may an acting Chairman be appointed, and how may urgent MCC approvals be obtained in exceptional circumstances (Section 4.2.1.4, p. 41)?",
+    o: [
+      "The oldest Group Head automatically chairs; written or video approvals are strictly prohibited",
+      "The Chairman may delegate any committee member to act as Chairman; in exceptional circumstances approvals may be obtained via telephone/video conference or written comments, with formal approval properly captured in MCC minutes",
+      "The Head of Internal Audit chairs the meeting; approvals may be given verbally without minuting",
+      "Only the BCC Chairman may appoint an acting MCC chair; urgent requests must wait for the next bi-weekly sitting"
+    ],
+    a: 1,
+    e: "Page 41 states that in the absence of Chairman and Vice Chairman, the Chairman may delegate any committee member to act as Chairman; special meetings may be convened at the MD's instance, and in exceptional circumstances approvals may be obtained by telephone/video conference or written comments captured in MCC minutes."
+  },
+  {
+    id: "s4-q23",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which statement accurately captures the composition, Secretariat, and quarterly mandate of the Criticized Assets Committee (CAC) under Section 4.2.1.6 (pp. 41–42)?",
+    o: [
+      "Chaired by Head of Internal Audit; Legal Dept is Secretariat; meets monthly solely to approve write-offs",
+      "Comprises MD (or designate) as Chairman, DMDs, ED Risk Management, SBU EDs, Credit Risk Management Groups (Secretariat), and Group Heads of units with criticized assets; convened at least quarterly to decide on remedial actions and/or provisioning",
+      "Comprises only CRO and Remedial Assets Unit; meets semi-annually solely for Watch List accounts",
+      "Chaired by BCC Chairman; Credit Governance Team is Secretariat; meets bi-weekly to originate new loans"
+    ],
+    a: 1,
+    e: "Sections 4.2.1.6 (pp. 41–42) lists those exact CAC members, designates Credit Risk Management Groups as Secretariat, allows the Chairman to nominate a designee to chair, and mandates quarterly meetings to review qualifying assets and decide on remedial actions and/or provisioning."
+  },
+  {
+    id: "s4-q24",
+    section: 4,
+    diff: "HARD",
+    q: "Under Section 4.2.2.1 (p. 42), toward which advanced Basel methodology must Credit Risk Management Groups undertake necessary groundwork and prepare the Bank?",
+    o: [
+      "Standardized Approach for Operational Risk",
+      "Advanced Internal Ratings Based (AIRB) approach on Basel requirements",
+      "Basic Indicator Approach for Market Risk",
+      "Simplified Standardized Approach for Credit Risk"
+    ],
+    a: 1,
+    e: "Page 42 tasks Credit Risk Management Groups with 'Undertaking necessary groundwork and preparing the bank to move towards Advanced Internal Ratings Based on Basel requirements.'"
+  },
+  {
+    id: "s4-q25",
+    section: 4,
+    diff: "HARD",
+    q: "To which governance bodies must Credit Risk Management Groups provide regular and ad-hoc credit risk management information reports, and what committee role do they play (Section 4.2.2.1, p. 43)?",
+    o: [
+      "Reports solely to CBN and External Auditors; act as voting chairs",
+      "Provide regular and ad-hoc reports to members of MCC, BCC, and BOD, and serve as Secretariat for the various credit committees",
+      "Provide reports solely to Business EDs; act as loan originators",
+      "Provide reports solely to CAC; act as internal auditors"
+    ],
+    a: 1,
+    e: "Page 43 requires Credit Risk Management Groups to provide regular credit risk MIS reports and ad-hoc reports to members of MCC, BCC, and BOD, and to serve as Secretariat for the various credit committees."
+  },
+  {
+    id: "s4-q26",
+    section: 4,
+    diff: "EXPERT",
+    q: "Under Section 4.2.2.2 (Credit Risk Review & Credit Administration, p. 44), which pair of duties is accurately assigned?",
+    o: [
+      "Credit Risk Review sets interest rates; Credit Admin grants waivers on pre-availment security",
+      "Credit Risk Review conducts anniversary reviews for renewal/performance assessment; Credit Administration & Documentation liaises with Legal Dept to confirm document adequacy and facilitate perfection of securities, and conducts independent borrower inquiries (e.g., from CBN credit bureau)",
+      "Credit Risk Review takes custody of title deeds; Credit Admin conducts site visits for new term loans",
+      "Credit Risk Review audits Conduct & Compliance; Credit Admin approves facility ratings"
+    ],
+    a: 1,
+    e: "Page 44 assigns anniversary reviews to Credit Risk Review, and tasks Credit Admin & Documentation with liaising with Legal to confirm adequacy and facilitate security perfection, maintaining custody of security documents, submitting external agency reports, and conducting independent inquiries (e.g., CBN credit bureau)."
+  },
+  {
+    id: "s4-q27",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which reporting and escalation responsibilities belong specifically to Credit Portfolio Management under Section 4.2.2.3 (pp. 44–45)?",
+    o: [
+      "Reviewing morning OD swings and issuing demand notices on classified facilities",
+      "Developing MIS, monitoring exposure/risk limits continuously, ensuring asset classification and provisioning per policy with reports to MCC and BCC, and sounding alerts to business units/functions on breaches or deviations",
+      "Pre-qualifying project consultants and conducting E&S due diligence audits",
+      "Negotiating out-of-court settlements and enforcing court judgements"
+    ],
+    a: 1,
+    e: "Pages 44–45 assign Credit Portfolio Management responsibility for risk assessment systems, MIS, continuous limit monitoring, asset classification and provisioning reports to MCC and BCC, and alerting business units/relevant functions for corrective action on breaches/deviations."
+  },
+  {
+    id: "s4-q28",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which specific analytical tasks are mandated for Loan Monitoring under Section 4.2.2.4 (p. 45)?",
+    o: [
+      "Drafting legal loan agreements and registering mortgages at the Land Registry",
+      "Analyzing restructured accounts to expose weaknesses, reviewing financial/non-financial covenants of approved FAMs for compliance, verifying collections are transaction/project-specific, and tracking/escalating Early Warning Signals (EWS)",
+      "Approving collateral substitutions and appointing independent warehousing agents",
+      "Reporting regulatory returns on CBN on-lending schemes and auditing security custody"
+    ],
+    a: 1,
+    e: "Section 4.2.2.4 (p. 45) includes reviewing end use of loan proceeds, confirming collections are transaction/project specific, tracking and escalating EWS, analyzing restructured accounts to expose weaknesses, and reviewing FAM financial and non-financial covenants for compliance."
+  },
+  {
+    id: "s4-q29",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which combination accurately reflects the duties of the Remedial Assets Management Unit under Section 4.2.2.5 (pp. 45–46)?",
+    o: [
+      "Originating new corporate credits and reviewing daily OD swings",
+      "Working with relationship teams to restructure delinquent facilities, exploring out-of-court settlements, realizing perfected collaterals of recalcitrant borrowers, enforcing court judgements, and regularly reviewing recovery agents/lawyers",
+      "Issuing Clean Legal Opinions and conducting title searches at Corporate Affairs Commission",
+      "Validating PD/LGD rating models and reviewing quarterly stress tests"
+    ],
+    a: 1,
+    e: "Pages 45–46 list all nine duties of the Remedial Assets Management Unit, including working with RMs on delinquent restructures, providing quality info to solicitors during litigation, exploring out-of-court settlements, selling perfected collaterals of recalcitrant borrowers, enforcing court judgements, and reviewing recovery agents/lawyers."
+  },
+  {
+    id: "s4-q30",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which of the following is a specific duty of the Legal Department in the credit creation and approval process under Section 4.2.2.6 (p. 46)?",
+    o: [
+      "Assigning initial Obligor Risk Ratings and calculating Expected Credit Loss",
+      "Assessing suitability of title deeds and arranging formal searches, preparing execution documentation for Customer/Surety Company Secretary, supervising external solicitors in perfection/up-stamping, and issuing demand notices to call in classified facilities",
+      "Monitoring end use of funds on a monthly basis and preparing FAM financial spreads",
+      "Approving Temporary Overdrafts up to 30 days and conducting farm visitations"
+    ],
+    a: 1,
+    e: "Section 4.2.2.6 (p. 46) assigns Legal Department duties including assessing perfection/up-stamping documents, title deed suitability and formal searches, preparing documentation for execution by Customer/Surety Company Secretary, supervising external solicitors, monitoring solicitor performance, issuing demand notices/calling in classified facilities, and assisting with complex transactions."
+  },
+  {
+    id: "s4-q31",
+    section: 4,
+    diff: "EXPERT",
+    q: "Under Section 4.2.2.7 (pp. 46–47), what specific project-constraint and consultant-oversight functions does the Project Monitoring Unit perform?",
+    o: [
+      "Monitoring only direct term loans above N10bn without involvement in contingent facilities",
+      "Evaluating project risks across cost, time, and scope constraints (pre- and post-disbursement), monitoring both project-related direct facilities and contingent facilities (Bonds & Guarantees), and pre-qualifying, selecting, and partnering with consultants (including interpreting/transcribing their technical reports)",
+      "Replacing external valuers for all retail residential mortgages",
+      "Approving waivers of pre-availment conditions in place of MCC"
+    ],
+    a: 1,
+    e: "Pages 46–47 mandate Project Monitoring Unit to monitor project-related direct facilities AND contingent facilities (Bonds & Guarantees), evaluate cost/time/scope constraints pre- and post-disbursement, track milestones, and pre-qualify/select/partner with consultants (interpreting/transcribing technical reports)."
+  },
+  {
+    id: "s4-q32",
+    section: 4,
+    diff: "EXPERT",
+    q: "Under Section 4.2.2.9 (Environmental and Social Risk Management, pp. 47–48), which risk tiers require independent E&S audits/due diligence, what triggers escalation, and what must ESRM confirm before availment?",
+    o: [
+      "High E&S risks only; escalates only upon loan default; confirms tax clearance certificates",
+      "High and moderate E&S risks require independent audits/due diligence; breaches of prescribed E&S action plans trigger timely escalation to senior management/committees; ESRM must assess and confirm suitability and completeness of all E&S due diligence documentation before sign-off for availment",
+      "Low E&S risks only; escalates annually to External Auditors; confirms title perfection",
+      "All retail consumer loans; escalates only to the Relationship Manager; confirms GSI mandate"
+    ],
+    a: 1,
+    e: "Pages 47–48 require ESRM to ensure IFC/regulatory compliance, conduct independent audits/due diligence on high and moderate E&S risks, escalate breaches of E&S action plans promptly to senior management/committees, and confirm suitability and completeness of all E&S due diligence documentation before sign-off for availment."
+  },
+  {
+    id: "s4-q33",
+    section: 4,
+    diff: "HARD",
+    q: "Under Section 4.2.3.1 (Specific Responsibilities of Customer-facing Business Units, p. 48), with whose concurrence must each customer-facing unit define and articulate its target market, risk acceptance criteria, and portfolio mix?",
+    o: [
+      "With concurrence from Group Internal Audit",
+      "With concurrence from Credit Risk Management",
+      "With concurrence from the Company Secretary",
+      "With concurrence from the Central Bank of Nigeria"
+    ],
+    a: 1,
+    e: "Section 4.2.3.1 (p. 48) explicitly states each customer-facing unit shall 'Define and articulate target market, risk acceptance criteria and portfolio mix, with concurrence from Credit Risk Management.'"
+  },
+  {
+    id: "s4-q34",
+    section: 4,
+    diff: "EXPERT",
+    q: "Which credit approval power is directly granted to Customer-facing Business Units under Section 4.2.3.1 (p. 49), and what delinquency responsibility do they retain?",
+    o: [
+      "They may approve all corporate loans up to N1bn unilaterally and transfer NPLs without CAC",
+      "They may approve credit facility requests in accordance with the Bank's preapproved credit programs, while proactively identifying potential delinquency and developing case-by-case responses to manage delinquency and support credit recovery",
+      "They may approve Negative List requests and waive pre-availment conditions",
+      "They have zero approval authority under preapproved credit programs and no role in delinquency management"
+    ],
+    a: 1,
+    e: "Page 49 lists among Customer-facing unit responsibilities: approving credit facility requests in accordance with the Bank's preapproved credit programs, developing case-by-case responses to manage delinquency, and proactively identifying potential delinquency to support recovery."
+  },
+  {
+    id: "s4-q35",
+    section: 4,
+    diff: "EXPERT",
+    q: "Under Section 4.2.3.1 (p. 49), what end-to-end documentation and specialist-coordination responsibilities rest specifically on each Relationship Manager?",
+    o: [
+      "Drafting board extracts and conducting semi-annual compliance audits of the vault",
+      "Serving as primary client interface, bringing in Industry/Product/Legal/Tax specialists when required, ensuring approval documentation is complete, and ensuring legal documentation is complete, consistent with internal approvals, and properly executed and filed",
+      "Approving drawdowns independently without Credit Admin or Legal sign-off",
+      "Conducting statutory reserve audits for RBL oil and gas facilities"
+    ],
+    a: 1,
+    e: "Page 49 specifies nine duties for each Relationship Manager from early consultation through maturity, including serving as primary client interface, ensuring balanced risk assessment in presentations, bringing in Industry/Product/Legal/Tax specialists when required, and ensuring both approval documentation and legal documentation (consistent with internal approvals) are complete, executed, and filed."
+  }
   // ==================== SECTION 5 ====================
   {
     id: "s5-q1",
