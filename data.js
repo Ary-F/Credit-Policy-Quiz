@@ -1072,6 +1072,356 @@ const QUESTIONS = [
     a: 1,
     e: "Section 5.3.6 (p. 75) includes affiliates (20% to <50% owned) with effective control/support/material economic relationship, and requires joint marketing letter approval by business head/ED and Head of Risk."
   },
+{
+    id: "s5-q11",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Section 5.1.1.1 (Dimensions for Identification of Risks, p. 50), how are 'Pre-settlement and Settlement Exposures' distinguished from 'Settled Exposures'?",
+    o: [
+      "Pre-settlement/Settlement exposures exist only in the Trading Book; Settled exposures include only funded term loans",
+      "Pre-settlement/Settlement exposures apply to Banking and Trading Books where settlement date falls on or after the cut-off date; Settled exposures apply to the Banking Book where the exposure creates a performance obligation or is an Equity investment without issuer performance obligation",
+      "Pre-settlement/Settlement exposures exclude off-balance sheet items; Settled exposures exclude equity investments",
+      "Pre-settlement/Settlement exposures have settlement dates strictly before the cut-off date"
+    ],
+    a: 1,
+    e: "Section 5.1.1.1 (p. 50) classifies Pre-settlement and Settlement exposures across Banking and Trading Books when settlement falls on or after the cut-off date, whereas Settled exposures are classified in the Banking Book and either create an obligor performance obligation or represent Equity investments where the issuer has no performance obligation."
+  },
+  {
+    id: "s5-q12",
+    section: 5,
+    diff: "EXPERT",
+    q: "Which set of transactions is explicitly listed on Access Bank's Negative List under Section 5.2.2 (pp. 51–52)?",
+    o: [
+      "Upstream oil exploration, telecom infrastructure, and agricultural equipment leasing",
+      "Credit to companies for buy-back of their securities, hostile company acquisitions, lending to supply equity in a start-up business, and finance of used items either as stock or Asset Finance",
+      "Syndicated project finance, government treasury bills, and export finance facilities",
+      "Commercial real estate for retail malls and contractor mobilization advances"
+    ],
+    a: 1,
+    e: "Pages 51–52 list 15 Negative List items including credit for securities buy-backs, production of ozone-depleting materials, supplying equity in a start-up business, hostile company acquisitions, speculative investments, bailing out NPL/watch-listed loans in other banks, and finance of used items either as stock or Asset Finance."
+  },
+  {
+    id: "s5-q13",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Sections 5.2.3–5.2.4 (p. 52), who identifies lines of business for the Restricted List, and what dual Board requirement applies to unsecured credit to bank directors (or companies controlled by their close associates/relatives)?",
+    o: [
+      "CRO identifies Restricted List; unsecured director credit requires only post-drawdown BCC ratification",
+      "MCC identifies Restricted List lines of business (BOD approves loans to them); unsecured credit to bank directors must be approved by the Board prior to drawdown AND mentioned at Board Meetings for ratification",
+      "BOD identifies Restricted List; unsecured director credit requires only MD approval prior to drawdown",
+      "Conduct & Compliance identifies Restricted List; unsecured director credit is banned even with Board approval"
+    ],
+    a: 1,
+    e: "Section 5.2.3 (p. 52) states MCC may identify Undesirable Lines of Business on the Restricted List (requiring BOD approval to lend), while Section 5.2.4 (p. 52) requires unsecured credit to bank directors/associates/relatives to be approved by the Board prior to drawdown and mentioned at Board Meetings for ratification."
+  },
+  {
+    id: "s5-q14",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Section 5.2.5 (Exposures to Politically Exposed Entities, pp. 52–53), which subtle office-holder placement and auditor restriction are accurately stated?",
+    o: [
+      "Deputy Governors are in Tier 1 alongside Governors; the Bank may lend to its principal accounting firm if fully cash-collateralized",
+      "Speaker of a State House of Assembly and a Tier 1 executive's Personal Assistant fall under Tier 1, while Deputy Governors fall under Tier 2; Access Bank shall NOT extend credit to its principal independent accounting firm/partners or any accounting firm regularly engaged to audit the bank/subsidiaries",
+      "State Commissioners fall under Tier 2; the Bank may lend to audit partners personally if below N10 million",
+      "Ambassadors and Ministers fall under Tier 3; external audit firms require MCC approval to borrow"
+    ],
+    a: 1,
+    e: "Pages 52–53 place President, VP, Governor, Senate President, Speaker Federal House, and Speaker State House of Assembly (including wives, close relatives, and Personal Assistant) in Tier 1, while Deputy Governors, Ministers, Ambassadors, and Federal lawmakers are in Tier 2. Page 53 strictly prohibits extending credit to the Bank's principal independent accounting firm or any regular audit firm/partners."
+  },
+  {
+    id: "s5-q15",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Section 5.2.6.1 (p. 53), which relatives are included in the term 'director', and which three categories are exempted from the Insider Related policy?",
+    o: [
+      "Includes spouse and children only; exempts all loans under N5 million",
+      "Includes director's wife, husband, father, mother, brother, sister, son, daughter, and their spouses; exempts employee credits under employment scheme of service, shareholders with <5% paid-up capital interest, and public limited liability companies where a director holds <5%",
+      "Includes spouse, parents, and siblings (excluding in-laws); exempts private companies where a director holds <10%",
+      "Includes cousins, nieces, and nephews; exempts only staff housing loans"
+    ],
+    a: 1,
+    e: "Section 5.2.6.1 (p. 53, citing Prudential Guidelines Sec 3.4) includes wife, husband, father, mother, brother, sister, son, daughter, and their spouses, and exempts credits under employee scheme of service, <5% shareholders, and PLCs where a director's interest is <5%."
+  },
+  {
+    id: "s5-q16",
+    section: 5,
+    diff: "EXPERT",
+    q: "Which two rules apply under Scope of the Policy (5.2.6.2) and Definition of Related Parties (5.2.6.3) on page 55?",
+    o: [
+      "Correspondent bank credits to bank directors are exempt; Related Party enterprise threshold is ≥10% voting rights",
+      "Extensions of credit to an executive officer, director, or principal shareholder (or related interest) by a correspondent bank are ALSO subject to this policy's restrictions; a Related Party enterprise includes any enterprise where covered persons hold ≥5% of shares or voting rights (BOFIA 2020 Sec 6)",
+      "Only domestic subsidiary loans are covered; Related Party threshold is >50% shareholding",
+      "Political or campaign committees controlled by an insider are excluded from the policy"
+    ],
+    a: 1,
+    e: "Page 55 item 4 explicitly subjects correspondent bank credit extensions to executive officers, directors, or principal shareholders to the policy's restrictions (item 2 also covers insider-controlled political/campaign committees), and Section 5.2.6.3 item 5 sets the Related Party enterprise threshold at ≥5% of shares or voting rights per BOFIA 2020 Sec 6."
+  },
+  {
+    id: "s5-q17",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under BOFIA 2020 Section 17 as incorporated in Section 5.2.6.4 (pp. 56–57), how must a director declare an interest if absent from the initial Board meeting or when submitting a general notice?",
+    o: [
+      "An email to the Company Secretary within 30 days suffices in both cases",
+      "If absent, the director must state his interest at the next BOD meeting held after becoming interested; a general notice has no effect unless given at a BOD meeting and the director ensures it is brought up and read at the next BOD meeting after it is given",
+      "A general notice remains valid indefinitely without being read at a subsequent BOD meeting",
+      "Declaration is only required if the facility exceeds N100 million"
+    ],
+    a: 1,
+    e: "Section 5.2.6.4 points 4–6 (pp. 56–57) require an absent director to declare interest at the next BOD meeting after becoming interested, and specify a general notice has no effect unless given at a BOD meeting and brought up and read at the next BOD meeting (with interest neither different in nature nor greater in extent)."
+  },
+  {
+    id: "s5-q18",
+    section: 5,
+    diff: "EXPERT",
+    q: "How do the two regulatory insider exposure ceilings in Sections 5.2.6.4 (p. 57) and 5.2.6.5 (p. 58) differ?",
+    o: [
+      "Both set an absolute 20% cap on paid-up capital with no exceptions",
+      "Section 5.2.6.4 (Prudential Guidelines 3.2a) prohibits granting an insider/group of related parties >20% of unimpaired shareholders' funds, whereas Section 5.2.6.5 point 8 caps lending to a director or significant shareholder at a maximum of 10% of paid-up capital except with prior CBN approval",
+      "10% applies to shareholders' funds while 20% applies to total deposits",
+      "20% applies to individual directors while 10% applies to all insiders combined"
+    ],
+    a: 1,
+    e: "Page 57 point 8 bars granting an insider (or group of related parties) >20% of shareholders' fund unimpaired by losses (Prudential Guidelines 3.2a), whereas page 58 point 8 caps lending to a director or significant shareholder at 10% of the bank's paid-up capital unless prior CBN approval is obtained."
+  },
+  {
+    id: "s5-q19",
+    section: 5,
+    diff: "HARD",
+    q: "Under Key Considerations for Insider-Related Credits (Section 5.2.6.5, p. 57), which rule governs proxies, interested approvers, and final document execution?",
+    o: [
+      "Insiders may act as proxies for third parties if disclosed in the FAM; Managing Director signs all insider credits",
+      "Insiders shall not act as proxies for third parties (who must approach at arm's length), interested Management/BOD members must not participate in approvals, and ALL insider-related credits must be signed by the Chief Risk Officer (CRO)",
+      "Interested directors may vote if 3/4 quorum is met; Head of Credit Admin signs all insider credits",
+      "Only insider credits over N50 million require the CRO's signature"
+    ],
+    a: 1,
+    e: "Section 5.2.6.5 points 5–7 (p. 57) bar interested Management/BOD members from approval decisions, prohibit insiders from acting as proxies for third parties, and mandate that all insider-related credits be signed by the CRO."
+  },
+  {
+    id: "s5-q20",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Reporting Requirements for Insider Loans (Section 5.2.6.7, p. 58), how often are BCC schedules and the insider database updated, and how are outstanding facilities to ex-Directors treated?",
+    o: [
+      "BCC schedule annually; database quarterly; ex-Directors reclassified as normal commercial borrowers upon resignation",
+      "BCC schedule submitted quarterly (by Credit Portfolio Unit); insider database updated monthly; exposures to ex-Directors with facilities existing prior to tenure expiration/resignation continue to be treated and reported as Insider-Related Exposures until fully discharged or paid down",
+      "BCC schedule monthly; database annually; ex-Directors remain insiders for 12 months post-exit only",
+      "BCC schedule semi-annually; database weekly; ex-Directors exempt unless still holding ≥5% equity"
+    ],
+    a: 1,
+    e: "Section 5.2.6.7 (p. 58) mandates quarterly BCC review schedules, monthly updates to the comprehensive insider database, and continued Insider-Related treatment/reporting for ex-Directors' pre-existing facilities throughout the facility life until fully discharged or paid down."
+  },
+  {
+    id: "s5-q21",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Disclosure Requirements (Section 5.2.6.8, p. 59), what six details must be disclosed in financial statement notes for non-performing insider loans, and who must express an opinion on related-party credits?",
+    o: [
+      "Principal, interest, tenor, rating, branch, and RM name; Chief Risk Officer must express an opinion",
+      "Security, maturity, performance, provision, interest-in suspense, and name of borrowers; external auditors and audit committees must include their opinion in their report",
+      "Collateral value, write-off date, guarantor name, and sector; Board Credit Committee must issue a public note",
+      "Only aggregate non-performing balance without borrower names; internal audit expresses an opinion"
+    ],
+    a: 1,
+    e: "Section 5.2.6.8(a) (p. 59) requires analysing the non-performing component by security, maturity, performance, provision, interest-in suspense, and name of borrowers, and mandates that external auditors and audit committees include their opinion on related-party credits in their report."
+  },
+  {
+    id: "s5-q22",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Monitoring Requirements (Section 5.2.6.9, pp. 60–61) and CBN Circular BSD/DO/CIR/VOL.1/01/18, what happens when a Director has a non-performing facility and dividends are due?",
+    o: [
+      "50% of the dividend is held in escrow while 50% is paid to the Director",
+      "The Director is disqualified from receiving dividend payments, and the dividend due is applied in full toward redeeming outstanding balances on the non-performing obligations (with CRM confirming facility status beforehand)",
+      "Dividends are paid normally unless the loan is classified as Lost for >360 days",
+      "Only cash dividends over N10 million are withheld pending BCC review"
+    ],
+    a: 1,
+    e: "Section 5.2.6.9 point 5 (p. 61) requires CRM to confirm a director's facility status prior to dividend payments; any director with a non-performing facility is disqualified from receiving dividends, which are applied in full toward redeeming the non-performing balances."
+  },
+  {
+    id: "s5-q23",
+    section: 5,
+    diff: "EXPERT",
+    q: "Before disbursing a facility to a Director (Sections 5.2.6.11–5.2.6.12, pp. 61–62), what two qualitative lending tests and three director-specific documents are required?",
+    o: [
+      "Concessional pricing allowed; requires offer letter, tax clearance, and passport only",
+      "Terms must not be less favourable to the bank than normally offered and must be in the bank's best interests; requires (1) signed blank shares transfer form to the Bank's nominated broker, (2) signed written dividend-application authorization, and (3) executed Director's Consent pledging Access Bank shares upon default",
+      "Terms must match staff loan rates; requires only a personal guarantee and board resolution",
+      "Requires CBN pre-approval for every N1 above N100,000 and a notarized net-worth affidavit only"
+    ],
+    a: 1,
+    e: "Pages 61–62 require terms not less favourable than normal and in the bank's best interests, plus a blank shares transfer form to the Bank's nominated broker, written dividend-offset authorization, and executed Director's Consent pledging Access Bank shares in default."
+  },
+  {
+    id: "s5-q24",
+    section: 5,
+    diff: "HARD",
+    q: "Under Section 5.2.7 (Guidance Limits, p. 62), what approval rule applies in all situations OTHER than RM + CRM discretion up to 10% of the advised facility?",
+    o: [
+      "The Group Head of the SBU may approve unilaterally up to 25%",
+      "Two credit officers must approve the allocation, and one of the credit officers must have a covering limit for the allocation amount",
+      "All allocations outside the 10% discretion automatically require Board Credit Committee approval",
+      "Only the Managing Director and Chief Risk Officer jointly may approve"
+    ],
+    a: 1,
+    e: "Section 5.2.7 (p. 62) specifies that beyond RM+CRM discretion up to 10%, 'two credit officers must approve the allocation and one of the credit officers must have a covering limit for the allocation amount,' ensuring collateral adequacy and cash flow as first way out."
+  },
+  {
+    id: "s5-q25",
+    section: 5,
+    diff: "EXPERT",
+    q: "Which combination accurately reflects Advised Facilities (5.2.8), Unadvised Facilities (5.2.9), and Temporary Extensions (5.2.10) on page 63?",
+    o: [
+      "Advised acceptance by LLC needs only RM sign-off; Unadvised facilities increase client exposure above collateral; Annual review date never resets after extension",
+      "Advised acceptance by a limited liability company must be supported by a Board Resolution; Unadvised facilities are used to keep balances within collateral cover or avoid penalty interest on excesses over prior facilities; Annual review date may be reset to one year from the approved extension date",
+      "Unadvised facilities are disclosed in the Offer Letter; Retail extensions require DMD approval regardless of amount",
+      "Advised facilities require no Offer Letter; Temporary extensions cannot reset the annual review date"
+    ],
+    a: 1,
+    e: "Page 63 mandates a Board Resolution for LLC acceptance of Advised Facilities, lists those exact two rationales for Unadvised Facilities, treats Retail extensions per credit program grids, and allows resetting the annual review date to one year from the approved extension date."
+  },
+  {
+    id: "s5-q26",
+    section: 5,
+    diff: "EXPERT",
+    q: "Why does Section 5.2.11 restrict asset-backed intra-group lending, and when is a Techno-Economic Viability (TEV) Study mandatory under Section 5.2.12 (pp. 63–64)?",
+    o: [
+      "Intra-group asset-backed lending is banned outright; TEV is required only for agricultural loans",
+      "Because assets can be shifted from one company to another within a group, the Bank will not engage in intra-group asset-backed lending without ensuring end use of funds; a TEV study (conducted internally or by chartered engineers/technicians) is mandatory whenever a project/asset involves a new technology or when demanded by appropriate authority",
+      "Intra-group lending uses relaxed underwriting standards; TEV may use unchartered general consultants",
+      "Intra-group lending requires 100% cash cover; TEV is optional for new technologies"
+    ],
+    a: 1,
+    e: "Section 5.2.11 (p. 63) applies standard underwriting to intra-group exposures and forbids asset-backed lending without ensuring end use of funds because assets can shift between group entities. Section 5.2.12 (p. 64) mandates TEV studies for new technology projects/assets (or as required by authority), using high-repute chartered engineers/technicians when external experts are needed."
+  },
+  {
+    id: "s5-q27",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under the One Obligor Concept (Section 5.3.2, p. 66), who determines and documents aggregation of related company obligations, and which entities are included?",
+    o: [
+      "Relationship Managers determine aggregation; only >50% owned subsidiaries are included",
+      "Approving Officers determine and document aggregation; includes ≥50% subsidiaries (direct + indirect), <50% affiliates where borrower exercises management control and strongly influences commercial fortunes, obligors linked by guarantees/endorsements, and all obligors under common ownership or control",
+      "Credit Administration determines aggregation; <50% affiliates are excluded regardless of control",
+      "Legal Department determines aggregation; common individual ownership is excluded"
+    ],
+    a: 1,
+    e: "Page 66 assigns responsibility to Approving Officers to determine and document aggregation, defining One Obligor to capture ≥50% subsidiaries, <50% affiliates with management control/strong commercial influence, guarantee/endorsement-linked obligors, and obligors under common corporate or individual ownership/control."
+  },
+  {
+    id: "s5-q28",
+    section: 5,
+    diff: "EXPERT",
+    q: "What statutory liability is highlighted under Section 5.3.3.1 (p. 67) for (a) bank staff failing to declare interest in a loan under BOFIA, and (b) loans becoming irrecoverable under the Failed Banks Act 1999?",
+    o: [
+      "BOFIA: administrative warning only; Failed Banks Act: borrower-only liability",
+      "BOFIA: fine and up to 3 years' imprisonment on conviction; Failed Banks Act: directors, shareholders, partners, managers, officers, and employees connected in any way with granting an irrecoverable loan with missing/no security or fictitious/unidentifiable debtor are held liable",
+      "BOFIA: 6 months' suspension; Failed Banks Act: applies only to Managing Directors",
+      "BOFIA: fine up to N100,000 with no imprisonment; Failed Banks Act: applies only to unsecured retail loans"
+    ],
+    a: 1,
+    e: "Page 67 warns that failure by bank staff to declare interest in a loan request is an offence under BOFIA carrying a fine and up to 3 years' imprisonment on conviction, and that under the Failed Banks Act, connected directors, shareholders, partners, managers, officers, and employees are held liable if security cannot be located/is absent or the debtor is non-existent/fake/unidentifiable."
+  },
+  {
+    id: "s5-q29",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Large Exposure Limits (Section 5.3.3.3, pp. 68–69), what three criteria deem counterparties a 'group of connected counterparties', what quantitative revenue/cost test signals economic interdependence, and when must breaches be reported?",
+    o: [
+      "Criteria: >25% shareholding, common auditor, or shared bank branch; 25% gross receipts; breaches reported monthly",
+      "Criteria: Control relationship (>50% voting rights/significant influence), Economic interdependence (minimum qualitative criterion includes ≥50% of annual gross receipts or expenditures from transactions with the other counterparty), and Common Directorship; breaches must be communicated to CBN immediately",
+      "Criteria: ≥20% shareholding and common parent only; 30% gross receipts; breaches reported quarterly",
+      "Criteria: Control (>75% voting rights) and Economic interdependence (≥75% receipts); breaches reported within 30 days"
+    ],
+    a: 1,
+    e: "Pages 68–69 list Control relationship (>50% voting rights, voting agreements, board/management influence), Economic interdependence (at a minimum ≥50% of annual gross receipts or gross expenditures, full/part guarantee risking guarantor default, irreplaceable output buyer, etc.), and Common Directorship; breaches must be communicated to CBN immediately."
+  },
+  {
+    id: "s5-q30",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Calculation of Exposure Value (Section 5.3.3.5, p. 69), how are (a) credit derivatives representing sold protection and (b) options valued, and how are negative net exposures treated?",
+    o: [
+      "Sold protection = notional face value without deduction; Options = delta-adjusted market value; negative net exposures remain negative",
+      "Sold protection = amount due if the referenced name triggers the instrument minus the absolute value of credit protection; Options = change(s) in option prices resulting from default of the underlying instrument; after aggregation, negative net exposures must be set to zero",
+      "Sold protection = zero exposure; Options = strike price only; negative net exposures offset debt securities",
+      "Both are valued strictly at original purchase cost"
+    ],
+    a: 1,
+    e: "Section 5.3.3.5 (p. 69) defines sold-protection credit derivative exposure as amount due on trigger minus absolute value of credit protection, and option exposure as option price change upon underlying default, requiring negative net exposures after aggregation to be set to zero."
+  },
+  {
+    id: "s5-q31",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Scope of Counterparties and Exemptions (Section 5.3.3.6, pp. 70–71), how do Intraday Interbank exposures, QCCP clearing exposures, and hedged exempted exposures differ?",
+    o: [
+      "Both Intraday Interbank and QCCP exposures are exempt from limits AND reporting; hedged exempted exposures remain exempt",
+      "Intraday Interbank exposures are exempt from both the large exposure limit AND reporting; QCCP clearing exposures are exempt from the large exposure framework limit but remain subject to regulatory reporting; exempted exposures hedged by a credit derivative are treated as an exposure to the protection provider",
+      "QCCP exposures are subject to the 20% limit; Intraday Interbank exposures are reported monthly",
+      "Exposures secured by the bank's own term deposit are never exempted"
+    ],
+    a: 1,
+    e: "Pages 70–71 specify: Intraday Interbank exposures are not subject to the large exposure framework for either reporting or limit application; QCCP clearing exposures are exempted from the framework limit but subject to regulatory reporting; and hedged exempted exposures are treated as an exposure to the counterparty providing the credit protection."
+  },
+  {
+    id: "s5-q32",
+    section: 5,
+    diff: "HARD",
+    q: "Under Regulatory Reporting for Large Exposures (Section 5.3.3.7, p. 71), besides exposures ≥10% of shareholders' funds, what additional counterparty set must Access Bank report monthly to the CBN?",
+    o: [
+      "Only the top 20 largest exposures above N1 billion",
+      "The one hundred (100) largest exposures to counterparties (irrespective of their values) plus all exempted exposures meeting the Large Exposure definition",
+      "The top 50 corporate exposures and top 50 retail exposures",
+      "Only exposures to foreign sovereigns and state governments"
+    ],
+    a: 1,
+    e: "Section 5.3.3.7 (p. 71) requires monthly CBN reporting of the one hundred (100) largest exposures to counterparties included in scope irrespective of values, plus all exempted exposures meeting the Large Exposure definition."
+  },
+  {
+    id: "s5-q33",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Risk Rating Limits (Sections 5.3.5–5.3.5.1, p. 73), who establishes and who approves Risk Rating Limits, and which obligor risk rating is applied to corporations versus banks?",
+    o: [
+      "Established by MCC, approved by BCC; uses subsidiary rating for corporations and local branch rating for banks",
+      "Established by the Chief Risk Officer and approved by MCC (subject to Regulatory Legal Lending Limits prevailing); applies the obligor risk rating of the parent company for corporations and the risk rating of the lead bank for banks",
+      "Established by Portfolio Management, approved by BOD; uses highest-rated affiliate for both",
+      "Established by SBU EDs, approved by MD; applies standalone borrower rating regardless of parent"
+    ],
+    a: 1,
+    e: "Page 73 states Risk Rating Limits are established by the CRO and approved by MCC (with Regulatory Legal Lending Limits always prevailing), and mandates using the parent company's obligor risk rating for corporations and the lead bank's risk rating for banks."
+  },
+  {
+    id: "s5-q34",
+    section: 5,
+    diff: "EXPERT",
+    q: "When measuring exposure against Risk Rating Limits via OSUC (Section 5.3.5.1, pp. 73–74), which exposures are excluded from OSUC, and what two items may OSUC be considered net of?",
+    o: [
+      "Excludes all contingent exposures; may be netted against third-party corporate guarantees and real estate mortgages",
+      "Excludes settlement and clearing exposure and Underwritten Positions (unless aged beyond the Extension Period); may be considered net of (1) reductions from asset sales and (2) risk mitigation restricted ONLY to On & Off Balance sheet netting",
+      "Excludes unused commitments; may be netted against cash collateral and letters of comfort",
+      "Excludes direct loans under 1 year; may be netted against all eligible collateral"
+    ],
+    a: 1,
+    e: "Pages 73–74 define OSUC (Outstandings + Unused Commitments) as excluding settlement/clearing exposure and non-aged Underwritten Positions, and permit netting OSUC solely against reductions from asset sales and On & Off Balance sheet netting."
+  },
+  {
+    id: "s5-q35",
+    section: 5,
+    diff: "EXPERT",
+    q: "Under Sections 5.3.5.7–5.3.5.8 (p. 75), which RRLE type is exempt from submitting an action plan/timeframe, do approved RRLEs require reapproval at Annual Review, and what is the RRLE reporting cadence?",
+    o: [
+      "Immaterial exceptions are exempt from action plans; all RRLEs must be reapproved at Annual Review; reported quarterly to BCC",
+      "Cash collateralized exceptions are excluded from requiring an action plan/timeframe; approved RRLEs do NOT need reapproval during Annual Review (though noted on FAM); reported monthly to MCC and reviewed quarterly by the CRO (including exceptions aged past resolution period)",
+      "Passive exceptions never need an action plan; RRLEs are reapproved semi-annually; reported weekly to MD",
+      "Long Term and Continuing RRLEs are exempt from action plans; reported annually to BOD"
+    ],
+    a: 1,
+    e: "Section 5.3.5.7 (p. 75) excludes cash collateralized exceptions from the action-plan/timeframe requirement and states approved RRLEs do not need reapproval during Annual Review (while remaining noted on the FAM). Section 5.3.5.8 mandates monthly reporting to MCC and quarterly CRO review including aged exceptions."
+  }
 
   // ==================== SECTION 6 ====================
   {
