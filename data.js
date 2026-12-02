@@ -931,6 +931,7 @@ const QUESTIONS = [
     a: 1,
     e: "Page 49 specifies nine duties for each Relationship Manager from early consultation through maturity, including serving as primary client interface, ensuring balanced risk assessment in presentations, bringing in Industry/Product/Legal/Tax specialists when required, and ensuring both approval documentation and legal documentation (consistent with internal approvals) are complete, executed, and filed."
   },
+  
   // ==================== SECTION 5 ====================
   {
     id: "s5-q1",
