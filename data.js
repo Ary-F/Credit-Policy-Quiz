@@ -930,7 +930,7 @@ const QUESTIONS = [
     ],
     a: 1,
     e: "Page 49 specifies nine duties for each Relationship Manager from early consultation through maturity, including serving as primary client interface, ensuring balanced risk assessment in presentations, bringing in Industry/Product/Legal/Tax specialists when required, and ensuring both approval documentation and legal documentation (consistent with internal approvals) are complete, executed, and filed."
-  }
+  },
   // ==================== SECTION 5 ====================
   {
     id: "s5-q1",
@@ -1421,7 +1421,7 @@ const QUESTIONS = [
     ],
     a: 1,
     e: "Section 5.3.5.7 (p. 75) excludes cash collateralized exceptions from the action-plan/timeframe requirement and states approved RRLEs do not need reapproval during Annual Review (while remaining noted on the FAM). Section 5.3.5.8 mandates monthly reporting to MCC and quarterly CRO review including aged exceptions."
-  }
+  },
 
   // ==================== SECTION 6 ====================
   {
